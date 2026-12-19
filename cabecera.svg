@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="356" viewBox="0 0 1440 356" role="img" aria-labelledby="brand title">
+  <title id="brand">SKILL ISSUE</title>
+  <desc id="title">No alquiles lo que puedes construir.</desc>
+  <defs>
+    <linearGradient id="slate" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#080b10"/><stop offset="1" stop-color="#151b24"/>
+    </linearGradient>
+    <radialGradient id="pulse">
+      <stop stop-color="#fe2946" stop-opacity=".38"/><stop offset="1" stop-color="#fe2946" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.25" fill="#758294" fill-opacity=".29"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="356" rx="14" fill="url(#slate)"/>
+  <rect x="835" width="605" height="356" rx="14" fill="url(#grid)"/>
+  <g stroke="#536071" stroke-width="2.5" stroke-linejoin="round" fill="none">
+    <path d="M898 83H1019L1092 156H1244L1352 48H1440M952 316H1022L1129 209H1270L1366 113H1440M920 41H1028L1092 105H1223L1328 0"/>
+    <path d="M986 356L1099 243H1293L1365 171H1440M1050 356L1124 282H1318L1386 214H1440"/>
+  </g>
+  <circle cx="1200" cy="181" r="168" fill="url(#pulse)"/>
+  <path d="M889 246H987L1052 181H1259L1366 74H1440" fill="none" stroke="#ff334e" stroke-width="5"/>
+  <g stroke="#ff425b" fill="#0b0d13" stroke-width="5">
+    <circle cx="889" cy="246" r="9"/><circle cx="1052" cy="181" r="9"/><circle cx="1259" cy="181" r="9"/>
+  </g>
+  <circle cx="1200" cy="181" r="67" fill="#0b0f16" stroke="#dfe4ed" stroke-width="3"/>
+  <path d="M1164 155L1190 181L1164 207M1201 207H1236" fill="none" stroke="#fff" stroke-width="9"/>
+  <path d="M68 79H120" stroke="#ff334e" stroke-width="6"/>
+  <text x="142" y="87" fill="#c6d0dc" font-family="Consolas,monospace" font-size="24" font-weight="bold" letter-spacing="3.5">SOFTWARE / IA / AUTOMATIZACIÓN</text>
+  <text x="61" y="210" fill="#f2f5fc" font-family="Arial Black,Arial,DejaVu Sans,sans-serif" font-weight="900" font-size="111" letter-spacing="-5.5">SKILL ISSUE<tspan fill="#ff334e">.</tspan></text>
+  <text x="68" y="286" fill="#fff" font-family="Arial,DejaVu Sans,sans-serif" font-size="31" font-weight="bold" letter-spacing=".1">NO ALQUILES LO QUE PUEDES <tspan fill="#ff4158">CONSTRUIR.</tspan></text>
+</svg>
