@@ -8,7 +8,7 @@ Desarrollo software y productos digitales en **SKILL ISSUE**. Trabajo con una Fa
 
 He desarrollado un panel para organizar el trabajo con Codex. Permite repartir un encargo entre especialistas, revisar el prompt antes de ejecutarlo y elegir qué información del proyecto llevar al siguiente encargo.
 
-**[Descargar para Windows x64](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.0.0/Agent-Control-Windows-x64-v1.0.0.zip)** · [Guía y capturas](https://github.com/SKILLISSUECODE/agent-control#guía-visual)
+**[Descargar para Windows x64](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.0.0/Agent-Control-Windows-x64-v1.0.0.zip)** · [Manual PDF · 20 páginas](https://github.com/SKILLISSUECODE/agent-control/blob/main/Manual-Agent-Control-ES.pdf) · [10 capturas del panel](https://github.com/SKILLISSUECODE/agent-control#guía-visual)
 
 [![Agent Control: selección de especialistas y preparación de un encargo](https://raw.githubusercontent.com/SKILLISSUECODE/agent-control/main/equipo.jpg)](https://github.com/SKILLISSUECODE/agent-control)
 
