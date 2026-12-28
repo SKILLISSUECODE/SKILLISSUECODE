@@ -12,8 +12,8 @@ He creado **Agent Control** para organizar el trabajo con Codex y comprobar qué
 
 | Español | English |
 |:---|:---|
-| [Guía paso a paso](https://github.com/SKILLISSUECODE/agent-control/blob/v1.2.0/GUIA-1.2.md) | [Step-by-step guide](https://github.com/SKILLISSUECODE/agent-control/blob/v1.2.0/GUIDE-1.2.md) |
-| [Manual ilustrado · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-ES.pdf) | [Illustrated manual · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-EN.pdf) |
+| [Manual en línea](https://github.com/SKILLISSUECODE/agent-control/blob/main/GUIA-1.2.md) | [Online manual](https://github.com/SKILLISSUECODE/agent-control/blob/main/GUIDE-1.2.md) |
+| [Manual de instrucciones · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-ES.pdf) | [Instruction manual · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-EN.pdf) |
 
 [![Agent Control 1.2.0 · Cinco ramas y un pico de cuatro en el ejemplo del Monitor](https://raw.githubusercontent.com/SKILLISSUECODE/agent-control/v1.2.0/monitor-es.jpg)](https://github.com/SKILLISSUECODE/agent-control)
 
