@@ -6,13 +6,18 @@ Desarrollo software y productos digitales en **SKILL ISSUE**. Trabajo con una Fa
 
 ## [Agent Control](https://github.com/SKILLISSUECODE/agent-control) · Descarga gratuita
 
-He desarrollado un panel para organizar el trabajo con Codex. Permite repartir un encargo entre especialistas, revisar el prompt antes de ejecutarlo y elegir qué información del proyecto llevar al siguiente encargo.
+He creado **Agent Control** para organizar el trabajo con Codex y comprobar qué ocurre al repartir una tarea. La versión **1.2.0** añade un Monitor con seis vistas, un simulador de trabajos en paralelo e instrucciones en español e inglés.
 
-**[Descargar 1.1.0 para Windows x64](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.1.0/Agent-Control-Windows-x64-v1.1.0.zip)** · [Guía 1.1](https://github.com/SKILLISSUECODE/agent-control/blob/main/GUIA-1.1.md) · [Manual base · PDF](https://github.com/SKILLISSUECODE/agent-control/blob/main/Manual-Agent-Control-ES.pdf) · [10 capturas del panel](https://github.com/SKILLISSUECODE/agent-control#guía-visual)
+**[Descargar 1.2.0 para Windows x64](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Agent-Control-Windows-x64-v1.2.0.zip)** · [Versión y verificación](https://github.com/SKILLISSUECODE/agent-control/releases/latest) · [English](https://github.com/SKILLISSUECODE/agent-control/blob/main/ENGLISH.md)
 
-[![Agent Control: selección de especialistas y preparación de un encargo](https://raw.githubusercontent.com/SKILLISSUECODE/agent-control/main/equipo.jpg)](https://github.com/SKILLISSUECODE/agent-control)
+| Español | English |
+|:---|:---|
+| [Guía paso a paso](https://github.com/SKILLISSUECODE/agent-control/blob/v1.2.0/GUIA-1.2.md) | [Step-by-step guide](https://github.com/SKILLISSUECODE/agent-control/blob/v1.2.0/GUIDE-1.2.md) |
+| [Manual ilustrado · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-ES.pdf) | [Illustrated manual · PDF](https://github.com/SKILLISSUECODE/agent-control/releases/download/v1.2.0/Manual-Agent-Control-1.2-EN.pdf) |
 
-En la pestaña **Contexto** puedes comparar las entradas antes y después de una compactación. Prueba el ejemplo o prepara prompts sin cuenta. Para ejecutar el equipo necesitas tu propia instalación de Codex y cuota disponible.
+[![Agent Control 1.2.0 · Cinco ramas y un pico de cuatro en el ejemplo del Monitor](https://raw.githubusercontent.com/SKILLISSUECODE/agent-control/v1.2.0/monitor-es.jpg)](https://github.com/SKILLISSUECODE/agent-control)
+
+Prueba **Monitor → Reparto → Probar ejemplo** sin cuenta ni consumo de IA. Compara los tokens antes y después de compactar y descubre cuándo añadir agentes deja de ahorrar tiempo. Para ejecutar un equipo real necesitas tu propio cliente de Codex y cuota disponible.
 
 ## En qué trabajo
 
